@@ -1,0 +1,18 @@
+{
+  "interval": 30,
+  "timeout": 5,
+  "failures": 2,
+  "cert_days": 14,
+  "devices": [
+    {
+      "name": "本机",
+      "group": "本地设备",
+      "local": true,
+      "services": [
+        {"name": "面板心跳", "url": "self"},
+        {"name": "首页", "url": "http://127.0.0.1:8890/"},
+        {"name": "监听端口", "host": "127.0.0.1", "port": 8890}
+      ]
+    }
+  ]
+}

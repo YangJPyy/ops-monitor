@@ -1,0 +1,16 @@
+/data/
+config.json
+!examples/config.json
+*.sqlite*
+*.db*
+*.log
+*.zip
+.env*
+*.pem
+*.key
+*.crt
+*.p12
+*.py[cod]
+__pycache__/
+.venv/
+.DS_Store
